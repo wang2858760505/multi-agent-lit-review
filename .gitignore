@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+temp_pdfs/
+*.log
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
